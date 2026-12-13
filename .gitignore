@@ -1,0 +1,37 @@
+# --- Data: downloaded from Kaggle, not redistributed (see data/README.md) ---
+data/*
+!data/README.md
+*.zip
+
+# --- Training outputs: weights and run folders are large and stay local ---
+runs/
+*.pth
+*.pt
+*.ckpt
+/samples/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Secrets ---
+.env
+kaggle.json
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
