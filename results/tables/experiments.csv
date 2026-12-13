@@ -1,0 +1,14 @@
+run,lr_d,lr_g,epochs,note
+1,0.0002,0.0001,400,sample images were not saved
+2,0.0002,0.0002,400,
+3,0.0002,0.0003,400,
+4,0.0002,0.001,400,
+5,0.0001,0.0002,400,
+6,0.00005,0.0002,400,
+7,0.00001,0.0002,600,
+8,0.00001,0.0002,+400,continuation of run 7
+9,0.0001,0.002,400,
+10,0.0002,0.0004,400,
+11,0.0002,0.0003,400,repeat of run 3
+12,0.0002,0.0003,+300,continuation of run 11
+13,0.0001,0.0001,400,Wasserstein loss (WGAN) instead of binary cross-entropy
