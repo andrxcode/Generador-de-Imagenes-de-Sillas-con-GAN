@@ -1,4 +1,4 @@
-"""Draw the README figures from the images in results/samples and results/thesis.
+"""Draw the GAN-to-3D README figure from the images in results/thesis.
 
 Usage:  python scripts/make_readme_figures.py
 """
@@ -12,7 +12,6 @@ from matplotlib.patches import FancyArrowPatch
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
-SAMPLES = ROOT / "results" / "samples"
 THESIS = ROOT / "results" / "thesis"
 FIGURES = ROOT / "results" / "figures"
 
@@ -25,18 +24,6 @@ def _clean(ax) -> None:
     ax.set_yticks([])
     for s in ax.spines.values():
         s.set_color(GRID)
-
-
-def samples_grid() -> None:
-    """The 32 samples of the final model, 4 rows x 8 columns."""
-    files = sorted(SAMPLES.glob("*.png"))
-    fig, axes = plt.subplots(4, 8, figsize=(12, 6.2))
-    for ax, f in zip(axes.flat, files, strict=False):
-        ax.imshow(Image.open(f).convert("RGB"))
-        _clean(ax)
-    fig.subplots_adjust(wspace=0.06, hspace=0.06, left=0.01, right=0.99, top=0.99, bottom=0.01)
-    fig.savefig(FIGURES / "samples.png", dpi=110, facecolor="white")
-    plt.close(fig)
 
 
 def gan_to_3d() -> None:
@@ -69,6 +56,5 @@ def gan_to_3d() -> None:
 
 if __name__ == "__main__":
     FIGURES.mkdir(parents=True, exist_ok=True)
-    samples_grid()
     gan_to_3d()
-    print("Saved samples.png and gan_to_3d.png")
+    print("Saved gan_to_3d.png")
