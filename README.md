@@ -23,7 +23,7 @@ Award (*accésit*, Engineering category) of the Cátedra de Comercio y Transform
 
 ### Watching it learn
 
-<!-- VIDEO: drag gan_training_epochs.mp4 here in the GitHub web editor; GitHub replaces this line with the video link. -->
+https://github.com/user-attachments/assets/33efa847-f6c5-45df-b3ff-c79c18d08567
 
 *30 seconds of one 300-epoch training run: a batch of generated chairs at each stage, and the loss
 curves (discriminator in red, generator in blue) with the current epoch marked in orange. Plot
