@@ -1,0 +1,15 @@
+# Training settings as saved in the thesis notebook (last state of its cells).
+# Every value can be changed; see docs/experiments.md for the runs that were compared.
+
+# The thesis did not record which generator produced the final samples; v3 is the deepest.
+generator: v3          # v1 (initial, 5 blocks), v2 (5 blocks, ngf=128) or v3 (6 blocks, ngf=64)
+lr_g: 0.0002           # generator learning rate
+lr_d: 0.0002           # discriminator learning rate
+beta1: 0.5             # Adam betas, as in DCGAN
+beta2: 0.999
+epochs: 600
+batch_size: 32
+g_steps: 2             # generator updates per discriminator update: 1 (scheme 1:1) or 2 (scheme 2:1)
+seed: 42               # new: the thesis runs were not seeded
+sample_every: 10       # epochs between sample grids, drawn from the same fixed noise
+checkpoint_every: 50
